@@ -14,6 +14,10 @@ int main()
     string sbcs="917813SB";
     cout<<B<<endl;
     cout<<xy<<" 神秘 "<<c<<B<<" 牛福 "<<"sbcs="<<sbcs<<endl;
+    cout<<"sb"<<91<<"cs"<<endl;
+    cout<<"SB  CS"<<endl;
+    cout<<sizeof(sbcs)<<endl;
+    cout<<sizeof(xy)<<endl;
     cout<<"________________"<<endl;
     cout<<c1<<endl;
     return 0;
