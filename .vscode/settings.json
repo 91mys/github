@@ -55,10 +55,5 @@
   "C_Cpp_Runner.useLeakSanitizer": false,
   "C_Cpp_Runner.showCompilationTime": false,
   "C_Cpp_Runner.useLinkTimeOptimization": false,
-  "C_Cpp_Runner.msvcSecureNoWarnings": false,
-  "vscode-autoGit.enabled": true,
-  "vscode-autoGit.syncAfterCommit": true,
-  "vscode-autoGit.debounceIntervalSeconds": 30,
-  "vscode-autoGit.syncInterval": 10,
-  "vscode-autoGit.statusBar": true
+  "C_Cpp_Runner.msvcSecureNoWarnings": false
 }
